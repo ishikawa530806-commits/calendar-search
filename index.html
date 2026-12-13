@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第◯◯曜日 検索</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>第◯◯曜日は何日？</h1>
+
+    <form id="search-form">
+      <div class="row">
+        <label>
+          <input type="number" id="year" min="1" max="9999" required>
+          <span>年</span>
+        </label>
+        <label>
+          <select id="month"></select>
+          <span>月の</span>
+        </label>
+      </div>
+      <div class="row">
+        <label>
+          <span>第</span>
+          <select id="nth">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </label>
+        <label>
+          <select id="weekday">
+            <option value="0" selected>日曜日</option>
+            <option value="1">月曜日</option>
+            <option value="2">火曜日</option>
+            <option value="3">水曜日</option>
+            <option value="4">木曜日</option>
+            <option value="5">金曜日</option>
+            <option value="6">土曜日</option>
+          </select>
+          <span>は？</span>
+        </label>
+      </div>
+      <button type="submit">調べる</button>
+    </form>
+
+    <p id="result" class="result" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
